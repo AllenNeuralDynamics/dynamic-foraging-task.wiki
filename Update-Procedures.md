@@ -9,7 +9,7 @@
    - The code should be tested on a personal computer. 
    - The code should be tested on a computer in 447 but "off production." This means it is tested by a scientist, without a mouse, during a gap in training. This manual testing should include all tasks the RAs normally perform, [checklist here.](https://alleninstitute.sharepoint.com/:w:/s/NeuralDynamics/ET7Oe2ggGLBNl4IQQwy0FQUB7gZJyj-EknNDeCd5KTrwsA?e=wAacCF)
 - The final layer of testing is on a limited set of two rigs. On monday morning, two rigs (B1 and B2) are automatically updated with `production_testing`. 
-- Experimenters will receive an email by 8am on monday morning alerting them of changes in the code. This email should cover: 
+- Experimenters will receive an email by 8am on monday morning alerting them of changes in the code. The email will be sent to the "AINDBehavior" (aind_behavior@AllenInstitute.onmicrosoft.com) mailing list. This email should cover: 
    - What has changed? 
    - What issues were solved? 
    - What is the expected change in behavior? 
