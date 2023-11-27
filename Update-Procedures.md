@@ -1,0 +1,16 @@
+## Protocol to update the software in 447
+- During production (run by RAs) the computers in 447 will run a clean copy of `origin/main`, except for designated testing computers on monday and tuesday which will run a clean copy of `origin/production_testing`
+- Changes to the foraging GUI code are pulled into `production_testing` through a pull request that is reviewed by another scientist. 
+- Pull requests into `production_testing` must include documentation that covers: What has changed? What issues were solved? What is the expected change in behavior?
+- Before pulling updates into `production_testing`, two levels of testing must take place. 
+   - First, the code should be tested on a personal computer. 
+   - Second, the code should be tested on a computer in 447 but "off production." This means it is tested by a scientist, without a mouse, during a gap in training. This manual testing should include all tasks the RAs normally perform, [checklist here.](https://alleninstitute.sharepoint.com/:w:/s/NeuralDynamics/ET7Oe2ggGLBNl4IQQwy0FQUB7gZJyj-EknNDeCd5KTrwsA?e=wAacCF)
+- The final layer of testing is on a limited set of two rigs. On monday morning, two rigs are automatically updated with `production_testing`. Ideally this would be two rigs that are controlled by the same computer and include 1 pure behavior, and a fiber photometry rig. (B1/B2, or R1/R2 are options).
+   - [x] What rigs should be updated on mondays? (per discussions on #80, we should use B1 and B2)
+   - [ ] RA schedule needs to have flexible time on mondays
+- Experimenters will receive an email by 8am on monday morning alerting them of changes in the code. This email should cover: What has changed? What issues were solved? What is the expected change in behavior? Did any issues arise while testing on the rig? Is there any new behavior to look out for, or report. If the updates are significant, the RAs request notification on the preceeding friday afternoon. If the RAs need to change how they use the software, then this email needs to include detailed step-by-step instructions. 
+- On monday, the experimenters will report any issues by opening github issues and communicating directly with the scientists
+   - If the RAs encounter any problem, they will roll back to `origin/main` and run the mice normally.  
+   - Scientists who have updated code should be available on monday to assist with issues. 
+- On tuesday at the behavior meeting we review any issues and decide if the changes can stay, or be rolled back.
+- On wednesday, `production_testing` is automatically merged into `main`, and all the rigs are automatically updated to run `origin/main`. This means that unless the changes are rolled-back on tuesday they will default to be updated everywhere.
