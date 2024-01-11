@@ -1,19 +1,18 @@
-### For initial installation:
-- Clone repository onto your computer
-  - The installation directory should be `C:\Users\svc_aind_behavior\Documents\GitHub\`
-  - In the console: `git clone https://github.com/AllenNeuralDynamics/dynamic-foraging-task.git`
-      - If you do not have git installed, use: https://gitforwindows.org
-  - You can alternatively use the Github Desktop App to clone the repo
-- Install Bonsai on your computer
-  - In the console, change to the directory `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
-  - install bonsai with: `./setup.cmd`
-- Update the firmware of the Harp Behavior Board by following the instructions [here](https://harp-tech.org/articles/firmware.html).
-- Install the USBXpress software, for the newscale motor stage
-- Install the Spinnaker SDK, if a FLIR camera is being used
-- Install the NI-DAQ max driver if a NiDAQ is present (for optogenetics)
-- Create a `conda` environment, with python version 3.8
+### Clone repository onto your computer
+  - Open GitHub Desktop, click clone from URL
+  - URL: `https://github.com/AllenNeuralDynamics/dynamic-foraging-task.git`
+  - installation directory should be `C:\Users\svc_aind_behavior\Documents\GitHub\`
+
+### Install Bonsai on your computer
+  - In a file window, open `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
+  - Click on `setup.cmd`
+
+### Update the firmware of the Harp Behavior Board
+  - following the instructions [here](https://harp-tech.org/articles/firmware.html).
+  - This step is only needed for new Harp Boards
+
+### Create a `conda` environment, with python version 3.8
   - install `conda` [instructions here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/windows.html)
-  - Run `miniconda prompt`, and type `where conda`
   - Add conda to the path variable
     - [instructions from here](https://stackoverflow.com/questions/44515769/conda-is-not-recognized-as-internal-or-external-command)
     - Open Advanced System Settings
@@ -22,11 +21,18 @@
       - C:\Users\svc_aind_behavior\AppData\Local\miniconda3\Scripts
       - C:\Users\svc_aind_behavior\AppData\Local\miniconda3\Library\bin
       - C:\Users\svc_aind_behavior\AppData\Local\miniconda3\condabin
+  - Restart the computer
+  - Open `miniconda3 prompt`, and type `conda init`. Close, and reopen the prompt
   - Create an environment: `conda create -n Foraging python=3.8`
+
+### Use pip to install
+  - Open `miniconda3 prompt`
   - Activate the environment: `conda activate Foraging`
-- Use `pip` to install this repository:
-  - From the `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task` directory run `pip install -e .`
+  - change to the directory: `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task` 
+  - run `pip install -e .`
   - This should install all the required python packages. 
+
+
 - Copy `Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
   - Copy `<box num>` 1-4 depending on the computer
   - Configure the Behavior/Soundcard COM ports for each computer
