@@ -2,6 +2,7 @@
   - Open GitHub Desktop, click clone from URL
   - URL: `https://github.com/AllenNeuralDynamics/dynamic-foraging-task.git`
   - installation directory should be `C:\Users\svc_aind_behavior\Documents\GitHub\`
+  - NOTE: Temporary instructions, switch to branch `production_testing`
 
 ### Install Bonsai on your computer
   - In a file window, open `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
@@ -32,21 +33,25 @@
   - run `pip install -e .`
   - This should install all the required python packages. 
 
-
-- Copy `Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
+## Copy the Settings for each box
+- NOTE: There is an outstanding [issue](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/issues/147), so just copy 1 and 2 for every computer
+- NOTE: Double check you are on branch `production_testing` on Github Desktop
+- Copy `dynamic-foraging-task/src/setting_templates/Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
   - Copy `<box num>` 1-4 depending on the computer
   - Configure the Behavior/Soundcard COM ports for each computer
      - Unplug the USB cables for the Behavior and Soundcard boards for one of the two behavior boxes connected to each computer.
-     - In a file browser, navigated to `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
+     - In a file browser, navigate to `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
      - Click on `Bonsai`, then `New Project`
      - In the Toolbox window type `Device (Harp)`
      - Select the Node, then in the properties window, iterate through the COM Ports and look in the console window, which will tell you which board is connected to which COM port.
      - Plug in the other behavior box's boards and repeat the steps. 
   - The BonsaiOsc ports are determined by the box number, and should not be modified. 
-- Copy `Foraging<box num>.bat` to the Desktop
-  - Copy `<box num>` 1-4 depending on the computer
-- Configure `ForagingSettings.json`
-  - Copy the template from `src\foraging_gui\ForagingSettings.json` to `Users\svc_aind_behavior\Documents\ForagingSettings\ForagingSettings.json`
+## Set up the desktop shortcuts
+- Copy `dynamic-foraging-task\src\desktop_shortcuts\Foraging<box num>.bat` to the Desktop
+- Copy `<box num>` 1-4 depending on the computer
+## Configure `ForagingSettings.json`
+- Make a folder `Users\svc_aind_behavior\Documents\ForagingSettings`
+- Copy the template from `dynamic-foraging-task\src\setting_templates\ForagingSettings.json` to `Users\svc_aind_behavior\Documents\ForagingSettings\ForagingSettings.json`
   - You should not have to modify these settings:
     - "bonsai_path":"C:\\Users\\svc_aind_behavior\\Documents\\Github\\dynamic-foraging-task\\bonsai\\Bonsai.exe",
     - "bonsaiworkflow_path":"C:\\Users\\svc_aind_behavior\\Documents\\Github\\dynamic-foraging-task\\src\\workflows\\foraging.bonsai"
