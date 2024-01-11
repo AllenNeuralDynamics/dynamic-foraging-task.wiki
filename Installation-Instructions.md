@@ -50,6 +50,7 @@
 ### Set up the desktop shortcuts
 - Copy `dynamic-foraging-task\src\desktop_shortcuts\Foraging<box num>.bat` to the Desktop
 - Copy `<box num>` 1-4 depending on the computer
+- NOTE: There is an outstanding [issue](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/issues/147), so just copy 1 and 2 for every computer
 
 ### Configure `ForagingSettings.json`
 - Make a folder `Users\svc_aind_behavior\Documents\ForagingSettings`
