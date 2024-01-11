@@ -2,7 +2,7 @@
   - Open GitHub Desktop, click clone from URL
   - URL: `https://github.com/AllenNeuralDynamics/dynamic-foraging-task.git`
   - installation directory should be `C:\Users\svc_aind_behavior\Documents\GitHub\`
-  - NOTE: Temporary instructions, switch to branch `production_testing`
+  - NOTE: Temporary instructions, switch to branch `fix_147`
 
 ### Install Bonsai on your computer
   - In a file window, open `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
@@ -34,8 +34,7 @@
   - This should install all the required python packages. 
 
 ### Copy the Settings for each box
-- NOTE: There is an outstanding [issue](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/issues/147), so just copy 1 and 2 for every computer
-- NOTE: Double check you are on branch `production_testing` on Github Desktop
+- NOTE: Double check you are on branch `fix_147` on Github Desktop
 - Copy `dynamic-foraging-task/src/setting_templates/Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
   - Copy `<box num>` 1-4 depending on the computer (A,B,C,D maps to 1,2,3,4)
   - Configure the Behavior/Soundcard COM ports for each computer
@@ -48,9 +47,8 @@
   - The BonsaiOsc ports are determined by the box number, and should not be modified. 
 
 ### Set up the desktop shortcuts
-- Copy `dynamic-foraging-task\src\desktop_shortcuts\Foraging<box num>.bat` to the Desktop
-- Copy `<box num>` 1-4 depending on the computer
-- NOTE: There is an outstanding [issue](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/issues/147), so just copy 1 and 2 for every computer
+- Copy `dynamic-foraging-task\src\desktop_shortcuts\Box<box num>.bat` to the Desktop
+- Copy `<box num>` A-D depending on the computer
 
 ### Configure `ForagingSettings.json`
 - Make a folder `Users\svc_aind_behavior\Documents\ForagingSettings`
@@ -68,10 +66,10 @@
         - This is only for fiber-photometry  
         - Follow instructions on the [wiki](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Computer-Configuration) to install Arduino IDE (1.8x) and TeensyDuino
         - Once both are installed open ArduinoIDE, go to Tools>Port, select COMport cooresponding to Teensy4.1, and this value to the ForagingSettings.json
-    - "newscale_serial_num_tower1": For example 46103
-    - "newscale_serial_num_tower2": For example 46104
-    - "newscale_serial_num_tower3": For example 46105
-    - "newscale_serial_num_tower4": For example 46106
+    - "newscale_serial_num_box1": For example 46103
+    - "newscale_serial_num_box2": For example 46104
+    - "newscale_serial_num_box3": For example 46105
+    - "newscale_serial_num_box4": For example 46106
         - Determine the serial numbers of the Newscale Stages
             - Unplug the stages for one of the two boxes
             - Open Miniconda Prompt
@@ -80,7 +78,8 @@
             - `python`
             - `from MyFunctions import NewScaleSerialY `
             - `serial_num = NewScaleSerialY.get_instances()[0]`
-        - Edit `ForagingSettings.json` to add a line `"newscale_port_tower1":<serial number for rig 1>`
+        - Edit `ForagingSettings.json` to add a line `"newscale_serial_num_box1":<serial number for rig 1>`
+            - (A,B,C,D maps to 1,2,3,4)
 
 ### Create the log file folder
 - Create a log file folder at `Users\Documents\foraging_gui_logs`
