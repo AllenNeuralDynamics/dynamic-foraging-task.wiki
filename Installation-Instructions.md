@@ -37,7 +37,7 @@
 - NOTE: There is an outstanding [issue](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/issues/147), so just copy 1 and 2 for every computer
 - NOTE: Double check you are on branch `production_testing` on Github Desktop
 - Copy `dynamic-foraging-task/src/setting_templates/Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
-  - Copy `<box num>` 1-4 depending on the computer
+  - Copy `<box num>` 1-4 depending on the computer (A,B,C,D maps to 1,2,3,4)
   - Configure the Behavior/Soundcard COM ports for each computer
      - Unplug the USB cables for the Behavior and Soundcard boards for one of the two behavior boxes connected to each computer.
      - In a file browser, navigate to `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
