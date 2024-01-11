@@ -84,12 +84,3 @@
 ### Create the log file folder
 - Create a log file folder at `Users\Documents\foraging_gui_logs`
 
-#### Automatic Updates
-To configure automatic updates consistent with the [update protocol](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Software-Update-Procedures),please use TaskScheduler to automatically run three batch files at specified times of the week ([instructions](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Configure-Automatic-Updates))
-- On every computer:
-   - `\src\foraging_gui\update_from_github_to_main.bat` everyday at 6am
-- On the testing computer:
-   - `\src\foraging_gui\update_from_github_to_production_testing.bat` every monday at 6am
-   - `\src\foraging_gui\check_github_status.bat` every tuesday at 6am
-   - `\src\foraging_gui\update_from_github_to_main.bat` every W,Th,F,S,Su at 6am
-- These batch files will leave a log file at `~\Documents\foraging_gui_logs\github_log.txt`
