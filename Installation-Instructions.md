@@ -33,7 +33,7 @@
   - run `pip install -e .`
   - This should install all the required python packages. 
 
-## Copy the Settings for each box
+### Copy the Settings for each box
 - NOTE: There is an outstanding [issue](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/issues/147), so just copy 1 and 2 for every computer
 - NOTE: Double check you are on branch `production_testing` on Github Desktop
 - Copy `dynamic-foraging-task/src/setting_templates/Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
@@ -46,10 +46,12 @@
      - Select the Node, then in the properties window, iterate through the COM Ports and look in the console window, which will tell you which board is connected to which COM port.
      - Plug in the other behavior box's boards and repeat the steps. 
   - The BonsaiOsc ports are determined by the box number, and should not be modified. 
-## Set up the desktop shortcuts
+
+### Set up the desktop shortcuts
 - Copy `dynamic-foraging-task\src\desktop_shortcuts\Foraging<box num>.bat` to the Desktop
 - Copy `<box num>` 1-4 depending on the computer
-## Configure `ForagingSettings.json`
+
+### Configure `ForagingSettings.json`
 - Make a folder `Users\svc_aind_behavior\Documents\ForagingSettings`
 - Copy the template from `dynamic-foraging-task\src\setting_templates\ForagingSettings.json` to `Users\svc_aind_behavior\Documents\ForagingSettings\ForagingSettings.json`
   - You should not have to modify these settings:
