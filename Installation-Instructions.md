@@ -80,14 +80,9 @@
             - `from MyFunctions import NewScaleSerialY `
             - `serial_num = NewScaleSerialY.get_instances()[0]`
         - Edit `ForagingSettings.json` to add a line `"newscale_port_tower1":<serial number for rig 1>`
-   - Create shortcut to the camera workflows 
-- Create a log file folder at `~\Documents\foraging_gui_logs`
 
-#### To launch the software:
-- Run `foraging.bonsai` in `dynamic-foraging-task\src\workflows` to start Bonsai.
-- Activate the `conda` environment created above
-- Run `python dynamic-foraging-task\src\foraging_gui\Foraging.py` to start the GUI.
-- The GUI will leave a log file at `~\Documents\foraging_gui_logs\` named by the tower and date/time. 
+### Create the log file folder
+- Create a log file folder at `Users\Documents\foraging_gui_logs`
 
 #### Automatic Updates
 To configure automatic updates consistent with the [update protocol](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Software-Update-Procedures),please use TaskScheduler to automatically run three batch files at specified times of the week ([instructions](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Configure-Automatic-Updates))
