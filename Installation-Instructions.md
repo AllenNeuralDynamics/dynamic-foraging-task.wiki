@@ -62,7 +62,7 @@
     - "temporary_video_folder":"C:\\Users\\svc_aind_behavior\\Documents\\temporaryvideo\\",
     - "show_log_info_in_console":false (only used for debugging)
   - This field is mandatory and must be configured for each computer:
-    - "current_box": For example "Tower_EphysRig3", "Blue"
+    - "current_box": For example "Tower_EphysRig3", "447-1". For computers in 446/447, use "447-<tower_number>", for example: , "447-1"
   - These settings need to be configured for each computer:
     - "Teensy_COM": For example "COM10",
         - This is only for fiber-photometry  
