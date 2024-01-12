@@ -2,7 +2,6 @@
   - Open GitHub Desktop, click clone from URL
   - URL: `https://github.com/AllenNeuralDynamics/dynamic-foraging-task.git`
   - installation directory should be `C:\Users\svc_aind_behavior\Documents\GitHub\`
-  - NOTE: Temporary instructions, switch to branch `fix_147`
 
 ### Install Bonsai on your computer
   - In a file window, open `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
@@ -33,7 +32,6 @@
   - This should install all the required python packages. 
 
 ### Copy the Settings for each box
-- NOTE: Double check you are on branch `fix_147` on Github Desktop
 - Copy `dynamic-foraging-task/src/setting_templates/Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
   - Copy `<box num>` 1-4 depending on the computer (A,B,C,D maps to 1,2,3,4)
   - Configure the Behavior/Soundcard COM ports for each computer
