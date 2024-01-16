@@ -46,6 +46,7 @@
 ### Set up the desktop shortcuts
 - Copy `dynamic-foraging-task\src\desktop_shortcuts\Box<box num>.bat` to the Desktop
 - Copy `<box num>` A-D depending on the computer
+- Repeat for `Box<box num> with console.bat`
 
 ### Configure `ForagingSettings.json`
 - Make a folder `Users\svc_aind_behavior\Documents\ForagingSettings`
