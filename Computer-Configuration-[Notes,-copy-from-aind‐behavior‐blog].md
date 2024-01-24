@@ -48,7 +48,7 @@
 ## Install `dynamic-foraging-task` repository
    - [installation instructions](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Installation-Instructions)
 
-## Set up the Camera workflows
+## Set up the Camera workflows (after installing dynamic-foraging-task)
   - Create a folder `C:\Users\svc_aind_behavior\Documents\camera_workflows`
   - Copy the contents of `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\src\workflows\Cameras` to the new folder
   - Create a shortcut to the camera workflow, for each box 
@@ -62,7 +62,7 @@
 
 ## Configure the waterlog workflow launcher
    - [Documentation needed](https://github.com/AllenNeuralDynamics/aind-behavior-blog/issues/161)
-   - Looks like this is an MPE request
+   - This is an MPE request. 
 
 ## Configure the windows power saving settings
    - Settings/System/Power
@@ -80,12 +80,8 @@
    - Each director computer should be the client to the other director computers
    - organize the monitor layout on the director computers
    - If input director is giving notifications about clients being available, click the three dots in the upper right, and turn off all notifications from input director
+   - Need to provide a list of hostnames
 
-## Look and feel
- - Set a desktop background that is gray, but identifies the computers/rigs (https://github.com/AllenNeuralDynamics/aind-behavior-blog/issues/117)
- - Right click on the toolbar, and turn off News, and other things
- - Organize the desktop such that the shortcuts and the cameras and GUI are organized by box
- - [example](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Desktop-Organization)
 
 ## Data Transfer
  - Acquired Data will be daily transferred from experimental PCs to VAST server (\\allen\aind\scratch\svc_aind_behavior_transfer\).
@@ -106,8 +102,4 @@
    - [ ] Once both are installed, open the ArduinoIDE software, go to Tools>Board and select Teensy4.1
    - [ ] go to Tools>Port and select the COMport(Teensy Ports) corresponding to the Teenst4.1. This COMport# should be added to the ForagingSettings file.
    - [ ] close the ArduinoIDE software, which will not be use for daily operation.
-
-# Notes below here
-- Create a windows image or docker file with the computer configurations
-- discussion here: https://github.com/AllenNeuralDynamics/aind-behavior-blog/issues/115
 
