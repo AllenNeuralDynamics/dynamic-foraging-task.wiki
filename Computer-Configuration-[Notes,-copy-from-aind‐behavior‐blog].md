@@ -1,6 +1,3 @@
-# Reset Computer
-- IT resets the computer, adds it back to the domain, enables administrator priviledges for `svc_aind_behavior`, updates drivers
-- Some of the computers have a second hard drive. If the computer has a second hard drive it should be enabled
 
 # Behavior Boxes
 
