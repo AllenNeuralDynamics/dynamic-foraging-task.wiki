@@ -11,7 +11,7 @@
   - following the instructions [here](https://harp-tech.org/articles/firmware.html).
   - This step is only needed for new Harp Boards
 
-### Create a `conda` environment, with python version 3.9
+### Create a `conda` environment, with python version 3.11
   - install `conda` [instructions here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/windows.html)
   - Add conda to the path variable
     - [instructions from here](https://stackoverflow.com/questions/44515769/conda-is-not-recognized-as-internal-or-external-command)
@@ -22,7 +22,7 @@
       - C:\Users\svc_aind_behavior\AppData\Local\miniconda3\Library\bin
       - C:\Users\svc_aind_behavior\AppData\Local\miniconda3\condabin
   - Open `miniconda3 prompt`, and type `conda init`. Close, and reopen the prompt
-  - Create an environment: `conda create -n Foraging python=3.9`
+  - Create an environment: `conda create -n Foraging python=3.11`
 
 ### Use pip to install
   - Open `miniconda3 prompt`
