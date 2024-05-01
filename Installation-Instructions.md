@@ -86,3 +86,6 @@
 ### Allow scripts to run in PowerShell
 Open Powershell as an *Administrator*, then type the following command `Set-ExecutionPolicy RemoteSigned`
 
+# Trouble shooting
+### "Instance property BufferSize is not defined for type Bonsai.DAQmx.TriggeredAnalogOutput"
+Make sure the NIDaq software is installed
