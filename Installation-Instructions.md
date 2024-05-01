@@ -82,3 +82,6 @@
 ### Create the log file folder
 - Create a log file folder at `Users\Documents\foraging_gui_logs`
 
+### Allow scripts to run in PowerShell
+Open Powershell as an *Administrator*, then type the following command `Set-ExecutionPolicy RemoteSigned`
+
