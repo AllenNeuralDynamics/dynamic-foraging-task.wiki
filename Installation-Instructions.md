@@ -9,7 +9,7 @@
 
 ### Update the firmware of the Harp Behavior Board
   - following the instructions [here](https://harp-tech.org/articles/firmware.html).
-  - This step is only needed for new Harp Boards that haven't been used in another rig
+  - [Load the waveform to the soundcard](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Load-the-waveform-to-the-soundcard)
 
 ### Create a `conda` environment, with python version 3.11
   - install `conda` [instructions here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/windows.html)
