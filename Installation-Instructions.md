@@ -93,3 +93,9 @@ Make sure the NIDaq software is installed
 ### conda installation of the repository fails
 Go to System Properties/Advanced/Environment Variables
 Under `System Variables`, remove any entries for `PIP_INDEX_URL` and `PIP_TRUSTED_HOST`
+
+### Errors about git
+Ensure git is up to date
+- `git --version` in the command prompt
+- if its less than `2.30`, install a new version of git
+- make sure only one version of git is installed `where git`
