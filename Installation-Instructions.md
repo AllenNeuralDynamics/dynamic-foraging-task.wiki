@@ -89,3 +89,7 @@ Open Powershell as an *Administrator*, then type the following command `Set-Exec
 # Trouble shooting
 ### "Instance property BufferSize is not defined for type Bonsai.DAQmx.TriggeredAnalogOutput"
 Make sure the NIDaq software is installed
+
+### conda installation of the repository fails
+Go to System Properties/Advanced/Environment Variables
+Under `System Variables`, remove any entries for `PIP_INDEX_URL` and `PIP_TRUSTED_HOST`
