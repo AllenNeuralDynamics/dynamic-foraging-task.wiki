@@ -31,6 +31,7 @@
   - change to the directory: `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task` 
   - run `pip install -e .`
   - This should install all the required python packages. 
+  - If you encounter errors in dependency or finding repositories, see below for trouble shooting. 
 
 ### Copy the Settings for each box
 - Copy `dynamic-foraging-task/src/setting_templates/Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
