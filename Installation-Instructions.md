@@ -91,8 +91,9 @@ Open Powershell as an *Administrator*, then type the following command `Set-Exec
 Make sure the NIDaq software is installed
 
 ### conda installation of the repository fails
-Go to System Properties/Advanced/Environment Variables
-Under `System Variables`, remove any entries for `PIP_INDEX_URL` and `PIP_TRUSTED_HOST`
+- Open Advanced System Settings
+- Click on "Environment Variables"
+- Under `System Variables`, delete any entries for `PIP_INDEX_URL` and `PIP_TRUSTED_HOST`
 
 ### Errors about git
 Ensure git is up to date
