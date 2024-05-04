@@ -99,3 +99,4 @@ Ensure git is up to date
 - `git --version` in the command prompt
 - if its less than `2.30`, install a new version of git
 - make sure only one version of git is installed `where git`
+- if needed uninstall `cmndr`
