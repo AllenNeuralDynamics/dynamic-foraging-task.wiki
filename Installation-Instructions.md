@@ -81,6 +81,9 @@
         - This is only for fiber-photometry  
         - Follow instructions on the [wiki](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Computer-Configuration) to install Arduino IDE (1.8x) and TeensyDuino
         - Once both are installed open ArduinoIDE, go to Tools>Port, select COMport cooresponding to Teensy4.1, and this value to the ForagingSettings.json
+    - "FIP_workflow_path":
+        - This is only for fiber-photometry
+        - A string path to the `ThorFIP.bonsai` workflow in the `FIP_DAQ_control` repo
     - "newscale_serial_num_box1": For example 46103
     - "newscale_serial_num_box2": For example 46104
     - "newscale_serial_num_box3": For example 46105
