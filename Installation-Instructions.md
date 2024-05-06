@@ -48,8 +48,8 @@
   - `LeftLickDetector`: ?
   - `RightLickDetector`: ?
   - `HighSpeedCamera`: use `0` if not using high speed cameras, `1` otherwise
-     - The following settings are only relevant if `HighSpeedCamera` is enabled:
-  - `HasSideCameraLeft`: use `0` if not using a high speed left camera, `1` otherwise
+    - The following settings are only relevant if `HighSpeedCamera` is enabled:
+    - `HasSideCameraLeft`: use `0` if not using a high speed left camera, `1` otherwise
     - `HasSideCameraRight`: use `0` if not using high speed right camera, `1` otherwise
     - `HasBodyCamera`: use `0` if not using high speed body camera, `1` otherwise
     - `HasBottomCamera`: use `0` if not using high speed bottom camera, `1` otherwise
