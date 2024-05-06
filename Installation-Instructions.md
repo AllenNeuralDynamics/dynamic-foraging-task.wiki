@@ -44,6 +44,19 @@
      - Select the Node, then in the properties window, iterate through the COM Ports and look in the console window, which will tell you which board is connected to which COM port.
      - Plug in the other behavior box's boards and repeat the steps. 
   - The BonsaiOsc ports are determined by the box number, and should not be modified. 
+  - `AINDLickDetector` ?
+  - `LeftLickDetector` ?
+  - `RightLickDetector` ?
+  - `HighSpeedCamera` ?
+  - `SideCameraLeft` ?
+  - `BottomCamera` ?
+  - `SideCameraRight` ?
+  - `BodyCamera` ?
+  - `HasSideCameraLeft` ?
+  - `HasBottomCamera` ?
+  - `HasSideCameraRight` ?
+  - `HasBodyCamera` ?
+  - `codec` ?
 
 ### Set up the desktop shortcuts
 - Copy `dynamic-foraging-task\src\desktop_shortcuts\Box<box num>.bat` to the Desktop
