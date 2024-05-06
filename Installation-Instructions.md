@@ -44,19 +44,19 @@
      - Select the Node, then in the properties window, iterate through the COM Ports and look in the console window, which will tell you which board is connected to which COM port.
      - Plug in the other behavior box's boards and repeat the steps. 
   - The BonsaiOsc ports are determined by the box number, and should not be modified. 
-  - `AINDLickDetector` ?
-  - `LeftLickDetector` ?
-  - `RightLickDetector` ?
-  - `HighSpeedCamera` ?
+  - `AINDLickDetector`: use `1` if using the AIND Lickity Split detector, `0` otherwise
+  - `LeftLickDetector`: ?
+  - `RightLickDetector`: ?
+  - `HighSpeedCamera`: use `0` if not using high speed cameras, `1` otherwise
+  - `HasSideCameraLeft`: `0` or `1`
+  - `HasSideCameraRight`: `0` or `1`
+  - `HasBodyCamera`: `0` or `1`
+  - `HasBottomCamera`: `0` or `1`
   - `SideCameraLeft` ?
-  - `BottomCamera` ?
   - `SideCameraRight` ?
   - `BodyCamera` ?
-  - `HasSideCameraLeft` ?
-  - `HasBottomCamera` ?
-  - `HasSideCameraRight` ?
-  - `HasBodyCamera` ?
-  - `codec` ?
+  - `BottomCamera` ?
+  - `codec` The codec for high speed camera encoding
 
 ### Set up the desktop shortcuts
 - Copy `dynamic-foraging-task\src\desktop_shortcuts\Box<box num>.bat` to the Desktop
