@@ -48,14 +48,14 @@
   - `LeftLickDetector`: ?
   - `RightLickDetector`: ?
   - `HighSpeedCamera`: use `0` if not using high speed cameras, `1` otherwise
-  - `HasSideCameraLeft`: `0` or `1`
-  - `HasSideCameraRight`: `0` or `1`
-  - `HasBodyCamera`: `0` or `1`
-  - `HasBottomCamera`: `0` or `1`
-  - `SideCameraLeft` ?
-  - `SideCameraRight` ?
-  - `BodyCamera` ?
-  - `BottomCamera` ?
+  - `HasSideCameraLeft`: use `0` if not using a high speed left camera, `1` otherwise
+  - `HasSideCameraRight`: use `0` if not using high speed right camera, `1` otherwise
+  - `HasBodyCamera`: use `0` if not using high speed body camera, `1` otherwise
+  - `HasBottomCamera`: use `0` if not using high speed bottom camera, `1` otherwise
+  - `SideCameraLeft`: serial number for high speed left side camera
+  - `SideCameraRight`: serial number for high speed right side camera
+  - `BodyCamera`: serial number for high speed body camera
+  - `BottomCamera`: serial number for high speed bottom camera
   - `codec` The codec for high speed camera encoding
 
 ### Set up the desktop shortcuts
