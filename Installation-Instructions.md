@@ -36,7 +36,7 @@
 ### Copy the Settings for each box
 - Copy `dynamic-foraging-task/src/setting_templates/Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
   - Copy `<box num>` 1-4 depending on the computer (A,B,C,D maps to 1,2,3,4)
-  - Configure the Behavior/Soundcard COM ports for each computer
+  - Configure the Behavior/Soundcard COM ports for each computer ([instruction to find COM ports] (https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Find-the-COM-port-and-camera-serial-number))
      - Unplug the USB cables for the Behavior and Soundcard boards for one of the two behavior boxes connected to each computer.
      - In a file browser, navigate to `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
      - Click on `Bonsai`, then `New Project`
@@ -54,7 +54,7 @@
     - `HasSideCameraRight`: use `0` if not using high speed right camera, `1` otherwise
     - `HasBodyCamera`: use `0` if not using high speed body camera, `1` otherwise
     - `HasBottomCamera`: use `0` if not using high speed bottom camera, `1` otherwise
-    - `SideCameraLeft`: serial number for high speed left side camera
+    - `SideCameraLeft`: serial number for high speed left side camera ([instruction to find serial number] (https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Find-the-COM-port-and-camera-serial-number))
     - `SideCameraRight`: serial number for high speed right side camera
     - `BodyCamera`: serial number for high speed body camera
     - `BottomCamera`: serial number for high speed bottom camera
