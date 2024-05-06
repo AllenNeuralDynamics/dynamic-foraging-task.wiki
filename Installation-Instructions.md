@@ -45,8 +45,9 @@
      - Plug in the other behavior box's boards and repeat the steps. 
   - The BonsaiOsc ports are determined by the box number, and should not be modified. 
   - `AINDLickDetector`: use `1` if using the AIND Lickity Split detector, `0` otherwise
-  - `LeftLickDetector`: ?
-  - `RightLickDetector`: ?
+    - If using the AIND lick detector, then you need to set the following fields:
+    - `LeftLickDetector`: COM port for the left lick detector
+    - `RightLickDetector`: COM port for the right lick detector
   - `HighSpeedCamera`: use `0` if not using high speed cameras, `1` otherwise
     - The following settings are only relevant if `HighSpeedCamera` is enabled:
     - `HasSideCameraLeft`: use `0` if not using a high speed left camera, `1` otherwise
