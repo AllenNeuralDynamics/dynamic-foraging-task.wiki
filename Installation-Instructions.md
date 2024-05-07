@@ -11,6 +11,10 @@
   - following the instructions [here](https://harp-tech.org/articles/firmware.html).
   - [Load the waveform to the soundcard](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Load-the-waveform-to-the-soundcard)
 
+### Update the firmware of the Harp Sound Board
+  - following the instructions [here](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/files/15241153/Update.sound.card.firmware.v1.1.pdf).
+  - firmware is stored in \\allen\aind\scratch\Xinxin\SoundcardFirmware.
+
 ### Create a `conda` environment, with python version 3.11
   - install `conda` [instructions here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/windows.html)
   - Add conda to the path variable
