@@ -10,8 +10,8 @@
 ### Update the firmware of the Harp Behavior Board
   - following the instructions [here](https://harp-tech.org/articles/firmware.html).
 
-### Setting up the Harp Soundcard
-  -follow the instruction [here](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Setting-up-Harp-sound%E2%80%90card-(replacing-the-GUI))
+### Setting up the Harp Soundcard and uploading the GoCue soundwaveform
+  - follow the instruction [here](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Setting-up-Harp-sound%E2%80%90card-(replacing-the-GUI))
 
 
 ### Update the firmware of the Harp Sound Board
