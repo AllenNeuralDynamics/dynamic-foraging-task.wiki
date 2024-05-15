@@ -50,7 +50,7 @@
      - In a file browser, navigate to `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
      - Click on `Bonsai`, then `New Project`
      - In the Toolbox window type `Device (Harp)`
-     - Select the Node, then in the side tab in the main editor,iterate through the COM Ports and look in the console window, which will tell you which board is connected to which COM port. Note, it's not recommended to change COM ports in a Device-node-window that pops up when you double click the Device node. Dedicated node such as `Device (Harp.Behavior)` could be more stable.
+     - Select the Node, then in the side tab in the main editor, iterate through the COM Ports and look in the console window, which will tell you which board is connected to which COM port. Note, it's not recommended to change COM ports in a Device-node-window that pops up when you double click the Device node as it causes glitchy behavior. Dedicated node such as `Device (Harp.Behavior)` could be more stable.
      - Plug in the other behavior box's boards and repeat the steps. 
   - The BonsaiOsc ports are determined by the box number, and should not be modified. 
   - `AINDLickDetector`: use `1` if using the AIND Lickity Split detector, `0` otherwise
