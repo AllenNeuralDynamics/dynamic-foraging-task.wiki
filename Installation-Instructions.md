@@ -129,3 +129,6 @@ Ensure git is up to date
 - if its less than `2.30`, install a new version of git
 - make sure only one version of git is installed `where git`
 - if needed uninstall `cmndr`
+
+### Trials stall after the first trial
+Make sure the firmware on the harp boards is up to date
