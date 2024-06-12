@@ -115,7 +115,7 @@
 - Create a log file folder at `Users\Documents\foraging_gui_logs`
 
 ### Allow scripts to run in PowerShell
-Open Powershell as an *Administrator*, then type the following command `Set-ExecutionPolicy RemoteSigned`
+Open Powershell as an *Administrator*, then type the following command `Set-ExecutionPolicy RemoteSigned`. Type `Y` or `A` when prompted.
 
 ### Attempt to run the GUI
 Click on the "BoxX.bat" shortcut you added to the desktop. The gui should initialize. If it does not, see the trouble shooting steps below.
@@ -130,18 +130,25 @@ Make sure the NIDaq software is installed
 - Under `System Variables`, delete any entries for `PIP_INDEX_URL` and `PIP_TRUSTED_HOST`
 
 ### Errors about git
-Ensure git is up to date
-- `git --version` in the command prompt
-- if its less than `2.30`, install a new version of git (see below).
-- make sure only one version of git is installed `where git`
-- if needed uninstall `cmndr`. 'cmnder' is not registered by "Add/remove programs." To remove, you will need to delete it from 'C:/Program Files/' AND the recycling bin. Once it is gone, install a new version of git.
+- Note: Git errors can be sneaky, because they sometimes masquerade as python errors. For example: 
+![image](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/assets/4682638/c25fbc42-4739-4c76-ad3b-1a628f4d8866)
+
+    is just a git error, NOT problem with the Foraging python code.
+- Ensure git is up to date
+    -`git --version` in the command prompt
+    - if its less than `2.30`, install a new version of git (see below).
+- type `where git` into a command line to see where git is installed. If there is more than one version of git and/or the git path includes cmder, then uninstall cmnder:
+    - if needed uninstall `cmnder`. 'cmnder' is not registered by "Add/remove programs." To remove, you will need to delete it from 'C:/Program Files/' AND the recycling bin. Once it is gone, install a new version of git.
 - TO INSTALL GIT: (re) install git:
     - open the anaconda/miniconda prompt. Activate the Foraging environment: `conda activate Foraging`
-    - use conda to install git: 'conda install git'
+    - use conda to install git: `conda install git`
     - use `git --version` to confirm that everything worked.
 
 ### Errors about missing python packages.
 - Try repeating the `pip install -e .` step in the dynamic-foraging-gui. This can happen if, for example, someone has changed pushed changes that change dependencies since you last ran this command.
+
+### PowerShell has a warning about scripts
+- redo the "Allow scripts to run in PowerShell" step. Remember to run as admin, and to respond to the prompts.
 
 ### Trials stall after the first trial
 Make sure the firmware on the harp boards is up to date
