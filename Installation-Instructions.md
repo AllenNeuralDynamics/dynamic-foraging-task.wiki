@@ -45,13 +45,19 @@
 ### Copy the Settings for each box
 - Copy `dynamic-foraging-task/src/setting_templates/Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
   - Copy `<box num>` 1-4 depending on the computer (A,B,C,D maps to 1,2,3,4)
-  - Configure the Behavior/Soundcard COM ports for each computer ([instruction to find COM ports](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Find-the-COM-port-and-camera-serial-number))
-     - Unplug the USB cables for the Behavior and Soundcard boards for one of the two behavior boxes connected to each computer.
+  - Configure the Behavior/Soundcard COM ports for each computer ([instruction to find COM ports](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Find-the-COM-port-and-camera-serial-number)). 
+     - Unplug the USB cables for the Behavior and Soundcard boards for one of the two behavior boxes connected to each computer. If it is difficult to access the harp boards, you can plug them all in at once and see the note below.
      - In a file browser, navigate to `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
      - Click on `Bonsai`, then `New Project`
      - In the Toolbox window type `Device (Harp)`
-     - Select the Node, then in the side tab in the main editor, iterate through the COM Ports and look in the console window, which will tell you which board is connected to which COM port. Note, it's not recommended to change COM ports in a Device-node-window that pops up when you double click the Device node as it causes glitchy behavior. Dedicated node such as `Device (Harp.Behavior)` could be more stable.
+     - Select the Node, then in the side tab in the main editor, iterate through the COM Ports and look in the console window, which will tell you which board is connected to which COM port. 
+          - NOTE: it's not recommended to change COM ports in a Device-node-window that pops up when you double click the Device node as it causes glitchy behavior. Dedicated node such as `Device (Harp.Behavior)` could be more stable.
+![HowToHarp](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/assets/4682638/40fc9a6e-b0be-49b2-b6f5-961fa1276cb9)
      - Plug in the other behavior box's boards and repeat the steps. 
+     - NOTE: in some cases, it can be difficult to access/plug-unplug the harp boards. In this case, you can use bonsai to identify which board is which. If you select select a COM port for a generic harp node (as in the previous step), information about which harp device has been selected will display in the bonsai consol.
+![image](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/assets/4682638/63e7751c-3014-4c8a-af66-834cc0e9e26b)
+
+
   - The BonsaiOsc ports are determined by the box number, and should not be modified. 
   - `AINDLickDetector`: use `1` if using the AIND Lickity Split detector, `0` otherwise
     - If using the AIND lick detector, then you need to set the following fields:
@@ -130,9 +136,9 @@ Ensure git is up to date
 - make sure only one version of git is installed `where git`
 - if needed uninstall `cmndr`. 'cmnder' is not registered by "Add/remove programs." To remove, you will need to delete it from 'C:/Program Files/' AND the recycling bin. Once it is gone, install a new version of git.
 - TO INSTALL GIT: (re) install git:
-    - open the anaconda/miniconda prompt. Activate the Foraging enviornment: `conda activate Foraging`
+    - open the anaconda/miniconda prompt. Activate the Foraging environment: `conda activate Foraging`
     - use conda to install git: 'conda install git'
-    - use 'git --version' to confirm that everything worked.
+    - use `git --version` to confirm that everything worked.
 
 ### Trials stall after the first trial
 Make sure the firmware on the harp boards is up to date
