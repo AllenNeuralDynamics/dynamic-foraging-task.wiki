@@ -121,6 +121,9 @@ Open Powershell as an *Administrator*, then type the following command `Set-Exec
 - Click on the "BoxX.bat" shortcut you added to the desktop. The gui should initialize. If it does not, see the trouble shooting steps below.
 - Press the start button to start the task. There should be audible 'beeps' as the sound cue plays for each trial. Confirm that the task runs for several trials. 
 
+### You probably aren't done yet :(
+Congrats on making it this far, but if this is a new computer you still need to finish configuring it. Go back to [here](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Computer-Configuration#install-cuda) so that you can finish with setting up the computer.
+
 # Trouble shooting
 ### "Instance property BufferSize is not defined for type Bonsai.DAQmx.TriggeredAnalogOutput"
 Make sure the NIDaq software is installed
