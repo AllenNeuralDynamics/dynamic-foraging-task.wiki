@@ -137,11 +137,14 @@ Make sure the NIDaq software is installed
 - Ensure git is up to date
     -`git --version` in the command prompt
     - if its less than `2.30`, install a new version of git (see below).
-- type `where git` into a command line to see where git is installed. If there is more than one version of git and/or the git path includes cmder, then uninstall cmnder:
-    - if needed uninstall `cmnder`. 'cmnder' is not registered by "Add/remove programs." To remove, you will need to delete it from 'C:/Program Files/' AND the recycling bin. Once it is gone, install a new version of git.
+- type `where git` into a command line to see where git is installed. If there is more than one version of git and/or the git path includes cmder, then uninstall cmder:
+    - if needed uninstall `cmder`. 'cmder' is not registered by "Add/remove programs." To remove, you will need to delete it from 'C:/Program Files/' AND THEN THE RECYCLING BIN. It is going to ask you for admin privileges to do this, and it's easier if you select "Do this for all current files."  Once it is gone, install a new version of git.
+
+    ![image](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/assets/4682638/171126c2-2c93-4d00-869c-26330b742efa)
+
 - TO INSTALL GIT: (re) install git:
     - open the anaconda/miniconda prompt. Activate the Foraging environment: `conda activate Foraging`
-    - use conda to install git: `conda install git`
+    - use conda to install git: `conda install git` and agree (`y`) to the prompts.
     - use `git --version` to confirm that everything worked.
 
 ### Errors about missing python packages.
@@ -149,6 +152,9 @@ Make sure the NIDaq software is installed
 
 ### PowerShell has a warning about scripts
 - redo the "Allow scripts to run in PowerShell" step. Remember to run as admin, and to respond to the prompts.
+
+### Bonsai and/or the GUI complain about cameras or COM ports not existing or having the wrong ID.
+- Check the Settings for the box .json in the Foraging Settings folder. Something here is probably set wrong for this computer.
 
 ### Trials stall after the first trial
 Make sure the firmware on the harp boards is up to date
