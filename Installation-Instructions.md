@@ -126,9 +126,13 @@ Make sure the NIDaq software is installed
 ### Errors about git
 Ensure git is up to date
 - `git --version` in the command prompt
-- if its less than `2.30`, install a new version of git.
+- if its less than `2.30`, install a new version of git (see below).
 - make sure only one version of git is installed `where git`
-- if needed uninstall `cmndr`. 'cmnder' is not registered by "Add/remove programs." To remove, you will need to delete it from 'C:/Program Files/' AND the recycling bin. Once it is gone, you can d
+- if needed uninstall `cmndr`. 'cmnder' is not registered by "Add/remove programs." To remove, you will need to delete it from 'C:/Program Files/' AND the recycling bin. Once it is gone, install a new version of git.
+- TO INSTALL GIT: (re) install git:
+    - open the anaconda/miniconda prompt. Activate the Foraging enviornment: `conda activate Foraging`
+    - use conda to install git: 'conda install git'
+    - use 'git --version' to confirm that everything worked.
 
 ### Trials stall after the first trial
 Make sure the firmware on the harp boards is up to date
