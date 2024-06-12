@@ -13,12 +13,9 @@
 ### Setting up the Harp Soundcard and uploading the GoCue soundwaveform
   - follow the instruction [here](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Setting-up-Harp-sound%E2%80%90card-(replacing-the-GUI))
 
-
 ### Update the firmware of the Harp Sound Board
   - following the instructions [here](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/files/15241153/Update.sound.card.firmware.v1.1.pdf).
   - firmware is stored in \\allen\aind\scratch\Xinxin\SoundcardFirmware.
-
-
 
 ### Create a `conda` environment, with python version 3.11
   - install `conda` [instructions here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/windows.html)
@@ -120,11 +117,14 @@
 ### Allow scripts to run in PowerShell
 Open Powershell as an *Administrator*, then type the following command `Set-ExecutionPolicy RemoteSigned`
 
+### Attempt to run the GUI
+Click on the "BoxX.bat" shortcut you added to the desktop. The gui should initialize. If it does not, see the trouble shooting steps below.
+
 # Trouble shooting
 ### "Instance property BufferSize is not defined for type Bonsai.DAQmx.TriggeredAnalogOutput"
 Make sure the NIDaq software is installed
 
-### conda installation of the repository fails
+### conda installation of the repository fails (e.g. errors about incompatible packages.)
 - Open Advanced System Settings
 - Click on "Environment Variables"
 - Under `System Variables`, delete any entries for `PIP_INDEX_URL` and `PIP_TRUSTED_HOST`
@@ -139,6 +139,9 @@ Ensure git is up to date
     - open the anaconda/miniconda prompt. Activate the Foraging environment: `conda activate Foraging`
     - use conda to install git: 'conda install git'
     - use `git --version` to confirm that everything worked.
+
+### Errors about missing python packages.
+- Try repeating the `pip install -e .` step in the dynamic-foraging-gui. This can happen if, for example, someone has changed pushed changes that change dependencies since you last ran this command.
 
 ### Trials stall after the first trial
 Make sure the firmware on the harp boards is up to date
