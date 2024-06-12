@@ -118,7 +118,8 @@
 Open Powershell as an *Administrator*, then type the following command `Set-ExecutionPolicy RemoteSigned`. Type `Y` or `A` when prompted.
 
 ### Attempt to run the GUI
-Click on the "BoxX.bat" shortcut you added to the desktop. The gui should initialize. If it does not, see the trouble shooting steps below.
+- Click on the "BoxX.bat" shortcut you added to the desktop. The gui should initialize. If it does not, see the trouble shooting steps below.
+- Press the start button to start the task. There should be audible 'beeps' as the sound cue plays for each trial. Confirm that the task runs for several trials. 
 
 # Trouble shooting
 ### "Instance property BufferSize is not defined for type Bonsai.DAQmx.TriggeredAnalogOutput"
