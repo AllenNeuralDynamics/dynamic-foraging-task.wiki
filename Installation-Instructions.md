@@ -138,18 +138,28 @@ Make sure the NIDaq software is installed
 ![image](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/assets/4682638/c25fbc42-4739-4c76-ad3b-1a628f4d8866)
 
     is just a git error, NOT problem with the Foraging python code.
-- Ensure git is up to date
-    -`git --version` in the command prompt
-    - if its less than `2.30`, install a new version of git (see below).
-- type `where git` into a command line to see where git is installed. If there is more than one version of git and/or the git path includes cmder, then uninstall cmder:
-    - if needed uninstall `cmder`. 'cmder' is not registered by "Add/remove programs." To remove, you will need to delete it from 'C:/Program Files/' AND THEN THE RECYCLING BIN. It is going to ask you for admin privileges to do this, and it's easier if you select "Do this for all current files."  Once it is gone, install a new version of git.
+- Ensure git is up to date and that you are using a stand alone git install, not something installed by another program (usually 'cmder').
+    -to check the git version, type `git --version` in the command prompt
+        - if its less than `2.30`, install a new version of git (see below).
+    - type `where git` into a command line to see where git is installed. If there is more than one version of git and/or the git path includes cmder, then uninstall cmder:
+        - if needed uninstall `cmder`. 'cmder' is not registered by "Add/remove programs." To remove, you will need to delete it from 'C:/Program Files/' AND THEN THE RECYCLING BIN. It is going to ask you for admin privileges to do this, and it's easier if you select "Do this for all current files."  Once it is gone, install a new version of git.
 
     ![image](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/assets/4682638/171126c2-2c93-4d00-869c-26330b742efa)
 
 - TO INSTALL GIT: (re) install git:
-    - open the anaconda/miniconda prompt. Activate the Foraging environment: `conda activate Foraging`
-    - use conda to install git: `conda install git` and agree (`y`) to the prompts.
-    - use `git --version` to confirm that everything worked.
+    - If you have not already installed the Github Desktop gui, a "good" version of git will install automatically when you do. See: https://github.com/git-guides/install-git#install-git-on-windows
+    - If you already did the above step, reinstalling the Desktop gui WILL NOT install git. You need to do this yourself. A link to download is here. Accept all defaults, excepting the note in the next bullet.: https://gitforwindows.org/, with more detailed instructions here if you have problems: https://github.com/git-guides/install-git#install-git-on-windows. 
+    - NOTE: all of the default settings work here, EXCEPT that you already went to the trouble of installing OpenSSH. You can therefore select the "external OpenSSH" option.
+![image](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/assets/4682638/a28b1036-e54e-40d5-9317-a10cf4136ac9)
+
+- I think I got everything under control, how do I check if it is right?
+    - typing `where git` into a command prompt should now point you to one and only one version of git in a stand alone program folder, e.g.:
+ 
+    ![image](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/assets/4682638/7bada6fe-8107-497c-b71f-d62bd6f99963)
+
+
+
+
 
 ### Errors about missing python packages.
 - Try repeating the `pip install -e .` step in the dynamic-foraging-gui. This can happen if, for example, someone has changed pushed changes that change dependencies since you last ran this command.
