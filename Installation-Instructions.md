@@ -167,4 +167,4 @@ Make sure the NIDaq software is installed
 - Check the Settings for the box .json in the Foraging Settings folder. Something here is probably set wrong for this computer.
 
 ### Trials stall after the first trial
-Make sure the firmware on the harp boards is up to date, and that you have the [and that you have the driver installed for the computer](Setting up Harp sound‐card (replacing the GUI) · AllenNeuralDynamics/aind-behavior-blog Wiki (github.com))
+Make sure the firmware on the harp boards is up to date, and that you have the [and that you have the driver installed for the computer](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Setting-up-Harp-sound%E2%80%90card-(replacing-the-GUI))
