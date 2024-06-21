@@ -1,12 +1,14 @@
-### Clone repository onto your computer
+## Clone repository onto your computer
   - Open GitHub Desktop, click clone from URL
   - URL: `https://github.com/AllenNeuralDynamics/dynamic-foraging-task.git`
   - installation directory should be `C:\Users\svc_aind_behavior\Documents\GitHub\`
 
-### Install Bonsai on your computer
+## Install Bonsai on your computer
   - In a file window, open `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
   - Click on `setup.cmd`
 
+## Update Harp board firmware:
+- Skip this step unless you know what you are doing
 ### Update the firmware of the Harp Behavior Board
   - following the instructions [here](https://harp-tech.org/articles/firmware.html).
 
@@ -17,7 +19,7 @@
   - following the instructions [here](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/files/15241153/Update.sound.card.firmware.v1.1.pdf).
   - firmware is stored in \\allen\aind\scratch\Xinxin\SoundcardFirmware.
 
-### Create a `conda` environment, with python version 3.11
+## Create a `conda` environment, with python version 3.11
   - install `conda` [instructions here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/windows.html)
   - Add conda to the path variable
     - [instructions from here](https://stackoverflow.com/questions/44515769/conda-is-not-recognized-as-internal-or-external-command)
@@ -31,7 +33,7 @@
   - Open `miniconda3 prompt`, and type `conda init`. Close, and reopen the prompt
   - Create an environment: `conda create -n Foraging python=3.11`
 
-### Use pip to install
+## Use pip to install
   - Open `miniconda3 prompt`
   - Activate the environment: `conda activate Foraging`
   - change to the directory: `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task` 
@@ -39,7 +41,7 @@
   - This should install all the required python packages. 
   - If you encounter errors in dependency or finding repositories, see below for trouble shooting. 
 
-### Copy the Settings for each box
+## Copy the Settings for each box
 - Copy `dynamic-foraging-task/src/setting_templates/Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
   - Copy `<box num>` 1-4 depending on the computer (A,B,C,D maps to 1,2,3,4)
   - Configure the Behavior/Soundcard COM ports for each computer ([instruction to find COM ports](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Find-the-COM-port-and-camera-serial-number)). 
@@ -72,12 +74,12 @@
     - `BottomCamera`: serial number for high speed bottom camera
     - `codec` The codec for high speed camera encoding
 
-### Set up the desktop shortcuts
+## Set up the desktop shortcuts
 - Copy `dynamic-foraging-task\src\desktop_shortcuts\Box<box num>.bat` to the Desktop
 - Copy `<box num>` A-D depending on the computer
 - Repeat for `Box<box num> with console.bat`
 
-### Configure `ForagingSettings.json`
+## Configure `ForagingSettings.json`
 - Make a folder `Users\svc_aind_behavior\Documents\ForagingSettings`
 - Copy the template from `dynamic-foraging-task\src\setting_templates\ForagingSettings.json` to `Users\svc_aind_behavior\Documents\ForagingSettings\ForagingSettings.json`
   - You should not have to modify these settings:
@@ -111,18 +113,12 @@
         - Edit `ForagingSettings.json` to add a line `"newscale_serial_num_box1":<serial number for rig 1>`
             - (A,B,C,D maps to 1,2,3,4)
 
-### Create the log file folder
-- Create a log file folder at `Users\Documents\foraging_gui_logs`
+## Create the log file folder
+- Create a log file folder at `Users\svc_aind_behavior\Documents\foraging_gui_logs`
 
-### Allow scripts to run in PowerShell
-Open Powershell as an *Administrator*, then type the following command `Set-ExecutionPolicy RemoteSigned`. Type `Y` or `A` when prompted.
-
-### Attempt to run the GUI
-- Click on the "BoxX.bat" shortcut you added to the desktop. The gui should initialize. If it does not, see the trouble shooting steps below.
+## Attempt to run the GUI
+- Click on the "BoxX.bat" you added to the desktop. The gui should initialize. If it does not, see the trouble shooting steps below.
 - Press the start button to start the task. There should be audible 'beeps' as the sound cue plays for each trial. Confirm that the task runs for several trials. 
-
-### You probably aren't done yet :(
-Congrats on making it this far, but if this is a new computer you still need to finish configuring it. Go back to [here](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Computer-Configuration#install-cuda) so that you can finish with setting up the computer.
 
 # Trouble shooting
 ### "Instance property BufferSize is not defined for type Bonsai.DAQmx.TriggeredAnalogOutput"
