@@ -116,6 +116,9 @@
 - %userprofile%/.aws/credentials
 - Ask Han for the credentials
 
+## AIND Stage widget
+- SIPE will install the AIND stage controller if that is being used
+
 ## Attempt to run the GUI
 - Click on the "BoxX.bat" you added to the desktop. The gui should initialize. If it does not, see the trouble shooting steps below.
 - Press the start button to start the task. There should be audible 'beeps' as the sound cue plays for each trial. Confirm that the task runs for several trials. 
