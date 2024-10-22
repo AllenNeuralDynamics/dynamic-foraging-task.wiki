@@ -119,6 +119,12 @@
 ## AIND Stage widget
 - SIPE will install the AIND stage controller if that is being used
 
+## Add desktop links for switching branches
+- Create two desktop shortcuts that switch git branches and rebuild the conda environment
+- Right click on the desktop, create new shortcut
+- `Users\<username>\Documents\Github\dynamic-foraging-task\src\update_scripts\update_from_github_to_main.bat`, name it "Switch to main"
+- `Users\<username>\Documents\Github\dynamic-foraging-task\src\update_scripts\update_from_github_to_production_testing.bat`, name it "Switch to testing"
+
 ## Attempt to run the GUI
 - Click on the "BoxX.bat" you added to the desktop. The gui should initialize. If it does not, see the trouble shooting steps below.
 - Press the start button to start the task. There should be audible 'beeps' as the sound cue plays for each trial. Confirm that the task runs for several trials. 
