@@ -118,6 +118,10 @@
 
 ## AIND Stage widget
 - SIPE will install the AIND stage controller if that is being used
+- The following environment variables need to be configured:
+    - STAGE_UI_VERSION=widget
+    - PIP_EXTRA_INDEX_URL=http://eng-tools:3141/aibs/packages
+    - PIP_TRUSTED_HOST=eng-tools
 
 ## Add desktop links for switching branches
 - Create two desktop shortcuts that switch git branches and rebuild the conda environment
