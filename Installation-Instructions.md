@@ -112,10 +112,6 @@
 ## Create the log file folder
 - Create a log file folder at `Users\svc_aind_behavior\Documents\foraging_gui_logs`
 
-## Add AWS credentials
-- %userprofile%/.aws/credentials
-- Ask Han for the credentials
-
 ## AIND Stage widget
 - SIPE will install the AIND stage controller if that is being used
 - The following environment variables need to be configured:
@@ -132,6 +128,9 @@
 ## Attempt to run the GUI
 - Click on the "BoxX.bat" you added to the desktop. The gui should initialize. If it does not, see the trouble shooting steps below.
 - Press the start button to start the task. There should be audible 'beeps' as the sound cue plays for each trial. Confirm that the task runs for several trials. 
+
+## Set up the AutoTrain system
+As of 11/27/2024, the AutoTrain system relies on Han's temporary pipeline. See [instructions here](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Computer-Configuration#data-transfer-hans-temporary-pipeline).
 
 # Trouble shooting
 ### "Instance property BufferSize is not defined for type Bonsai.DAQmx.TriggeredAnalogOutput"
