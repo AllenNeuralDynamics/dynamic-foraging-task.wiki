@@ -76,7 +76,8 @@
 - Repeat for `Box<box num> with console.bat`
 
 ## Configure `ForagingSettings.json`
-- Make a folder `Users\svc_aind_behavior\Documents\ForagingSettings`
+- Make a folder `C:\Users\svc_aind_behavior\Documents\ForagingSettings\`
+- Make a second folder 'C:\behavior_data\'
 - Copy the template from `dynamic-foraging-task\src\setting_templates\ForagingSettings.json` to `Users\svc_aind_behavior\Documents\ForagingSettings\ForagingSettings.json`
   - You should not have to modify these settings:
     - "bonsai_path":"C:\\Users\\svc_aind_behavior\\Documents\\Github\\dynamic-foraging-task\\bonsai\\Bonsai.exe",
