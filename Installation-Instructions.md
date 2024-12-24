@@ -77,12 +77,12 @@
 
 ## Configure `ForagingSettings.json`
 - Make a folder `C:\Users\svc_aind_behavior\Documents\ForagingSettings\`
-- Make a second folder 'C:\behavior_data\'
+- Make a second folder `C:\behavior_data\`
 - Copy the template from `dynamic-foraging-task\src\setting_templates\ForagingSettings.json` to `Users\svc_aind_behavior\Documents\ForagingSettings\ForagingSettings.json`
   - You should not have to modify these settings:
     - "bonsai_path":"C:\\Users\\svc_aind_behavior\\Documents\\Github\\dynamic-foraging-task\\bonsai\\Bonsai.exe",
     - "bonsaiworkflow_path":"C:\\Users\\svc_aind_behavior\\Documents\\Github\\dynamic-foraging-task\\src\\workflows\\foraging.bonsai"
-    - "default_saveFolder": "C:\\Documents\\"
+    - "default_saveFolder": "C:\\behavior_data\\"
     - "temporary_video_folder":"C:\\Users\\svc_aind_behavior\\Documents\\temporaryvideo\\",
     - "show_log_info_in_console":false (only used for debugging)
   - This field is mandatory and must be configured for each computer:
