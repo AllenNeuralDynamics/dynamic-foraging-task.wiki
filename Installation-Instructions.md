@@ -30,7 +30,7 @@
       - C:\Users\svc_aind_behavior\AppData\Local\miniconda3\Library\bin
       - C:\Users\svc_aind_behavior\AppData\Local\miniconda3\condabin
     - If you see an entry for `AppData\Local\Microsoft\WindowsApps` move this path entry to the bottom
-  - Open `miniconda3 prompt`, and type `conda init`. Close, and reopen the prompt
+  - Open `miniconda3 prompt` (`Anaconda Prompt`), and type `conda init`. Close, and reopen the prompt
   - Create an environment: `conda create -n Foraging python=3.11`
 
 ## Use pip to install
