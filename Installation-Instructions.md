@@ -41,35 +41,6 @@
   - This should install all the required python packages. 
   - If you encounter errors in dependency or finding repositories, see [here](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Installation-Instructions#conda-installation-of-the-repository-fails-eg-errors-about-incompatible-packages) 
 
-## Copy the Settings for each box
-- Copy `dynamic-foraging-task/src/setting_templates/Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
-  - Copy `<box num>` 1-4 depending on the computer (A,B,C,D maps to 1,2,3,4)
-  - Configure the Behavior/Soundcard COM ports for each computer ([instruction to find COM ports](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Find-the-COM-port-and-camera-serial-number)). 
-     - Note: if your computer is running multiple behavior boxes (447), then you can unplug the USB cables for the Behavior and Soundcard boards for one of the two behavior boxes connected to each computer. 
-     - In a file browser, navigate to `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
-     - Click on `Bonsai`, then `New Project`
-     - In the Toolbox window type `Device (Harp)`
-     - Select the Node, then in the side tab in the main editor, iterate through the COM Ports and look in the console window, which will tell you which board is connected to which COM port. 
-
-
-
-  - The BonsaiOsc ports are determined by the box number, and should not be modified. 
-  - `AINDLickDetector`: use `1` if using the AIND Lickity Split detector, `0` otherwise
-    - If using the AIND lick detector, then you need to set the following fields:
-    - `LeftLickDetector`: COM port for the left lick detector
-    - `RightLickDetector`: COM port for the right lick detector
-  - `HighSpeedCamera`: use `0` if not using high speed cameras, `1` otherwise
-    - The following settings are only relevant if `HighSpeedCamera` is enabled:
-    - `HasSideCameraLeft`: use `0` if not using a high speed left camera, `1` otherwise
-    - `HasSideCameraRight`: use `0` if not using high speed right camera, `1` otherwise
-    - `HasBodyCamera`: use `0` if not using high speed body camera, `1` otherwise
-    - `HasBottomCamera`: use `0` if not using high speed bottom camera, `1` otherwise
-    - `SideCameraLeft`: serial number for high speed left side camera ([instruction to find serial number](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Find-the-COM-port-and-camera-serial-number))
-    - `SideCameraRight`: serial number for high speed right side camera
-    - `BodyCamera`: serial number for high speed body camera
-    - `BottomCamera`: serial number for high speed bottom camera
-    - `codec` The codec for high speed camera encoding
-
 ## Set up the desktop shortcuts
 - Copy `dynamic-foraging-task\src\desktop_shortcuts\Box<box num>.bat` to the Desktop
 - Copy `<box num>` A-D depending on the computer
@@ -109,6 +80,35 @@
             - `serial_num = NewScaleSerialY.get_instances()[0]`
         - Edit `ForagingSettings.json` to add a line `"newscale_serial_num_box1":<serial number for rig 1>`
             - (A,B,C,D maps to 1,2,3,4)
+
+## Copy the Settings for each box
+- Copy `dynamic-foraging-task/src/setting_templates/Settings_box<box num>.csv` to `Users\svc_aind_behavior\Documents\ForagingSettings`
+  - Copy `<box num>` 1-4 depending on the computer (A,B,C,D maps to 1,2,3,4)
+  - Configure the Behavior/Soundcard COM ports for each computer ([instruction to find COM ports](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Find-the-COM-port-and-camera-serial-number)). 
+     - Note: if your computer is running multiple behavior boxes (447), then you can unplug the USB cables for the Behavior and Soundcard boards for one of the two behavior boxes connected to each computer. 
+     - In a file browser, navigate to `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
+     - Click on `Bonsai`, then `New Project`
+     - In the Toolbox window type `Device (Harp)`
+     - Select the Node, then in the side tab in the main editor, iterate through the COM Ports and look in the console window, which will tell you which board is connected to which COM port. 
+
+
+
+  - The BonsaiOsc ports are determined by the box number, and should not be modified. 
+  - `AINDLickDetector`: use `1` if using the AIND Lickity Split detector, `0` otherwise
+    - If using the AIND lick detector, then you need to set the following fields:
+    - `LeftLickDetector`: COM port for the left lick detector
+    - `RightLickDetector`: COM port for the right lick detector
+  - `HighSpeedCamera`: use `0` if not using high speed cameras, `1` otherwise
+    - The following settings are only relevant if `HighSpeedCamera` is enabled:
+    - `HasSideCameraLeft`: use `0` if not using a high speed left camera, `1` otherwise
+    - `HasSideCameraRight`: use `0` if not using high speed right camera, `1` otherwise
+    - `HasBodyCamera`: use `0` if not using high speed body camera, `1` otherwise
+    - `HasBottomCamera`: use `0` if not using high speed bottom camera, `1` otherwise
+    - `SideCameraLeft`: serial number for high speed left side camera ([instruction to find serial number](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Find-the-COM-port-and-camera-serial-number))
+    - `SideCameraRight`: serial number for high speed right side camera
+    - `BodyCamera`: serial number for high speed body camera
+    - `BottomCamera`: serial number for high speed bottom camera
+    - `codec` The codec for high speed camera encoding
 
 ## Create the log file folder
 - Create a log file folder at `Users\svc_aind_behavior\Documents\foraging_gui_logs`
