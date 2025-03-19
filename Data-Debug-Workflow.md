@@ -12,7 +12,7 @@ This is the procedure to follow if your data is not available on Code Ocean. Dat
          - behavior-videos - if there's data
          - fib - if there's data
          - metadata-dir - rig.json (AIND rig definition), session.json (high-level info for the session, AIND format)
-     - Is the data saved on the acquisition computer? If not, it may be backed up on VAST - contact Kenta. 
+     - Is the data saved on the acquisition computer? If not, it may be backed up on an on-prem server - contact Kenta. 
  
 3. Data moves from the acquisition hard drive to VAST via aind-watchdog-service
     - Problems at this stage show up on the email report as **"stalled"** or **"lingering manifest"**
