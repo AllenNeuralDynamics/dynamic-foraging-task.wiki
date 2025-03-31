@@ -31,6 +31,7 @@ This is the procedure to follow if your data is not available on Code Ocean. Dat
 
 5. Data gets processed into NWB files 
     - Problems at this stage show up on the email report as **"No processed data"** and **"Processing errors"**
-    - You can see logs under the "Traceback" section of this dashboard https://aind.grafana.net/goto/NS4KMQ2Ng?orgId=1
+    - You can see logs under the "Traceback" section of this dashboard [grafana dashboard](https://aind.grafana.net/goto/NS4KMQ2Ng?orgId=1)
+    - You can also see logs under the "Timeline" tab of the pipeline: [Code Ocean Pipeline](https://codeocean.allenneuraldynamics.org/capsule/5712553/tree)
     - Ask for credentials if you don't have them
     - If failed at this step, talk to Ahad Bawany@SciComp. "My data uploaded, but did not process into NWBs, what should I do?"
