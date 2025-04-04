@@ -5,7 +5,7 @@
 
 ## Configure Automatic Updates
 
-  - Follow the steps shown here to [Configure Automatic Updates](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Configure-Automatic-Updates).
+  - Follow the steps to [Configure Automatic Updates](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Configure-Automatic-Updates).
 
 ## Install Bonsai on your computer
   - In a file window, open `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
