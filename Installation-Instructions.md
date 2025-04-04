@@ -3,6 +3,10 @@
   - URL: `https://github.com/AllenNeuralDynamics/dynamic-foraging-task.git`
   - installation directory should be `C:\Users\svc_aind_behavior\Documents\GitHub\`
 
+## Configure Automatic Updates
+
+  - Follow the steps shown here to [Configure Automatic Updates](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Configure-Automatic-Updates).
+
 ## Install Bonsai on your computer
   - In a file window, open `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task\bonsai`
   - Click on `setup.cmd`
