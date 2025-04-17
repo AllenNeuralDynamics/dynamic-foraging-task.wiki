@@ -35,3 +35,10 @@ This is the procedure to follow if your data is not available on Code Ocean. Dat
     - You can also see logs under the "Timeline" tab of the pipeline: [Code Ocean Pipeline](https://codeocean.allenneuraldynamics.org/capsule/5712553/tree)
     - Ask for credentials if you don't have them
     - If failed at this step, talk to Ahad Bawany@SciComp. "My data uploaded, but did not process into NWBs, what should I do?"
+
+
+6. Training was inadvertently done under a wrong subjectID
+    - Modify the existing watchdog manifest: replace subjectID and file locations thoroughly
+    - Modify the corresponding data: names, metadata, behavior-json, etc, change all of them using "replace function". (except for the pythonlog)
+    - If the data was already once uploaded under a wrong name, ask Jon Young at SciComp to archive data at s3/CO.
+    - cf:https://github.com/AllenNeuralDynamics/aind-behavior-blog/issues/1070
