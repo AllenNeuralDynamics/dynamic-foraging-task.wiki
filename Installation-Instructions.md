@@ -28,7 +28,7 @@
   - Add conda to the path variable
     - [instructions from here](https://stackoverflow.com/questions/44515769/conda-is-not-recognized-as-internal-or-external-command)
     - Open Advanced System Settings
-    - Click on "Environment Variables", then "Edit Path", then add the following paths:
+    - Click on "Environment Variables", then "Edit Path" (user not system), then add the following paths:
       - C:\Users\svc_aind_behavior\AppData\Local\miniconda3
       - C:\Users\svc_aind_behavior\AppData\Local\miniconda3\Scripts
       - C:\Users\svc_aind_behavior\AppData\Local\miniconda3\Library\bin
