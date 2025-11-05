@@ -20,7 +20,7 @@ This is the procedure to follow if your data is not available on Code Ocean. Dat
     - Manifests don't conflict each other - can run multiple sessions from the same mouse within a day.
     - Waiting to upload manifests are here: C:\Users\<user name>\Documents\aind_watchdog_service\manifests
     - Completed manifests are here: C:\Users\<user name>\Documents\aind_watchdog_service\manifests
-    - You can check the watchdog log here: http://eng-logtools:8080/?channel_filter=watchdog&hide=location,count
+    - You can check the watchdog log here (requires VPN, to on-site): http://eng-logtools:8080/?channel_filter=watchdog&hide=location,count
     - If your manifest failed to upload, talk to Patrick in SIPE: "Upload failed, what should I do?"
 
 4. Data moves from VAST to S3 bucket via aind-data-transfer-service
