@@ -142,6 +142,10 @@
 As of 11/27/2024, the AutoTrain system relies on Han's temporary pipeline. See [instructions here](https://github.com/AllenNeuralDynamics/aind-behavior-blog/wiki/Computer-Configuration#data-transfer-hans-temporary-pipeline).
 
 # Trouble shooting
+
+### Errors about pydantic 
+- Pydantic 2.11 created issues during one install. You may need to run `pip install pydantic==2.10.6` within an active Foraging conda environment. This seems to appear on most new builds as of 11/26/2025. 
+
 ### "Instance property BufferSize is not defined for type Bonsai.DAQmx.TriggeredAnalogOutput"
 Make sure the NIDaq software is installed
 
@@ -176,9 +180,6 @@ Make sure the NIDaq software is installed
 
 ### Errors about missing python packages.
 - Try repeating the `pip install -e .` step in the dynamic-foraging-gui. This can happen if, for example, someone has changed pushed changes that change dependencies since you last ran this command.
-
-### Errors about pydantic 
-- Pydantic 2.11 created issues during one install. You may need to run `pip install pydantic==2.10.6` within an active Foraging conda environment. 
 
 ### PowerShell has a warning about scripts
 - redo the "Allow scripts to run in PowerShell" step. Remember to run as admin, and to respond to the prompts.
