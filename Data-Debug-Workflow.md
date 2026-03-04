@@ -22,6 +22,7 @@ This is the procedure to follow if your data is not available on Code Ocean. Dat
     - Completed manifests are here: C:\Users\<user name>\Documents\aind_watchdog_service\manifests
     - You can check the watchdog log here (requires VPN, to on-site): http://eng-logtools:8080/?channel_filter=watchdog&hide=location,count
     - If your manifest failed to upload, talk to Patrick in SIPE: "Upload failed, what should I do?"
+    - Most uploads fail because of a bad project name, be sure to check your project name is one of the accepted names: http://aind-metadata-service/project_names
 
 4. Data moves from VAST to S3 bucket via aind-data-transfer-service
     - Problems at this stage show up on the email report as **"No data assets"**
