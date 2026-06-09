@@ -1,3 +1,4 @@
+# This page has been migrated [here](https://github.com/AllenNeuralDynamics/aind-behavior-blog/blob/main/docs/dynamic-foraging/data-debugging.md), please make updates to that documentation.
 This is the procedure to follow if your data is not available on Code Ocean. Data goes from the acquisition rig to Code Ocean through a series of steps. The first thing to understand is what step failed, then look at any log information available, and finally contact the appropriate person. 
 
 1. **"Missing data"**
