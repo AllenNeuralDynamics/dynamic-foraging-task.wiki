@@ -1,3 +1,4 @@
+# this information has been moved [here](https://github.com/AllenNeuralDynamics/aind-behavior-blog/blob/main/docs/dynamic-foraging/software.md#install-dynamic-foraging-task-repository), please make updates to that documentation.
 ## Clone repository onto your computer
   - Open GitHub Desktop, click clone from URL
   - URL: `https://github.com/AllenNeuralDynamics/dynamic-foraging-task.git`
