@@ -1,6 +1,11 @@
 # This page has been migrated [here](https://github.com/AllenNeuralDynamics/aind-behavior-blog/blob/main/docs/dynamic-foraging/data-debugging.md), please make updates to that documentation.
 This is the procedure to follow if your data is not available on Code Ocean. Data goes from the acquisition rig to Code Ocean through a series of steps. The first thing to understand is what step failed, then look at any log information available, and finally contact the appropriate person. 
 
+## Development Dashboard
+[Click here for SciComp's under-development dashboard](https://grafana-sipe.corp.alleninstitute.org/d/bea4c486-febc-4967-86f4-65c8a37ef9cf/process-status-arjun?orgId=4&from=now-24h&to=now&timezone=browser&var-acquisition_name=&var-event_type=$__all)
+
+## Debug workflow
+
 1. **"Missing data"**
     - Contact the trainer for that session to confirm if the mouse actually ran.
     - If the mouse did run, check to see if there is saved data on the acquisition hard drive
